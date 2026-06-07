@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Tracker - Nigeria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Grade Tracker</h1>
+            <p class="subtitle">Nigerian Educational System</p>
+        </header>
+
+        <section class="add-course">
+            <h2>Add Course</h2>
+            <div class="form-group">
+                <input type="text" id="courseName" placeholder="Course Name (e.g. ENG101)" maxlength="50" autocomplete="off">
+                <input type="number" id="courseScore" placeholder="Score (0-100)" min="0" max="100" step="0.01">
+                <button id="addBtn">Add Course</button>
+            </div>
+            <p id="errorMsg" class="error hidden"></p>
+        </section>
+
+        <section class="average-section">
+            <div class="average-card">
+                <span class="average-label">Overall Average</span>
+                <span id="averageDisplay" class="average-value">--</span>
+            </div>
+        </section>
+
+        <section class="course-list-section">
+            <h2>Courses</h2>
+            <div id="courseList" class="course-list">
+                <p class="empty-msg">No courses added yet.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
